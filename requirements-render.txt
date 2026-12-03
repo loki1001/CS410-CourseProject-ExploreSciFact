@@ -1,0 +1,4 @@
+-r requirements-ui.txt
+-r requirements-semantic.txt
+-r requirements-synthesis.txt
+gunicorn==27.0.1

@@ -1,0 +1,20 @@
+{
+  "bm25": {
+    "k1": 3.0,
+    "b": 0.25
+  },
+  "dirichlet": {
+    "mu": 5000
+  },
+  "tfidf": 0.23,
+  "logistic": 0.68,
+  "hybrid": {
+    "bm25": {
+      "k1": 3.0,
+      "b": 0.25
+    },
+    "candidate_depth": 10,
+    "rrf_constant": 20,
+    "semantic_model_name": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1"
+  }
+}

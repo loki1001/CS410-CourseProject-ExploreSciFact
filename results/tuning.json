@@ -1,0 +1,7000 @@
+{
+  "scored_partition": "tuning",
+  "split_random_seed": 410,
+  "settings": {
+    "bm25": {
+      "k1": 3.0,
+      "b": 0.25
+    },
+    "dirichlet": {
+      "mu": 5000
+    },
+    "tfidf": 0.23,
+    "logistic": 0.68
+  },
+  "tuning_trials": {
+    "document_retrieval": {
+      "bm25": [
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8014187812274636,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.806927292368188,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8124358035089126,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8124358035089126,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8124358035089126,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8184017119649584,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8184017119649584,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8140873115721541,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.1,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8151219898098646,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.808407248604312,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8139157597450366,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8139157597450366,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8139157597450366,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8139157597450366,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8194242708857611,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8194242708857611,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8200783567191767,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8200783567191767,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8202938027060686,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.820357169417392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.820357169417392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.820357169417392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8225780382251392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8225780382251392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8225780382251392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8225780382251392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8225780382251392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8223113448438316,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.822652745646439,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.2,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.822652745646439,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.81181559000809,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8192782765752542,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.819493722562146,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.819493722562146,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.819493722562146,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8198351233647532,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8308521456462022,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8308521456462022,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8313095429615235,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8308521456462022,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8318868238839129,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8318868238839129,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316713778970211,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.4,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8316901353658183,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8183501441258895,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8248933335043245,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8248933335043245,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8248933335043245,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8274129909808988,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8274129909808988,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8329215021216233,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8333788994369445,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.832344221199234,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.832344221199234,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8326109145805415,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8340637985318857,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8340637985318857,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8336064012165646,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8340637985318857,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.83340971269847,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.83340971269847,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.83340971269847,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.83340971269847,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8327556268650543,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.6,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8308014514386146,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8190434215609926,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8245519327017173,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8263854090573562,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8308592419603702,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8308592419603702,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8311259353416778,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8317800211750934,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837288532315818,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8346410794542751,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695963,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695963,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695963,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695963,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695963,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695961,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8350984767695961,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8361331550073068,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8361331550073068,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8344443909361806,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8324902155097409,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 0.8,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8324902155097409,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8349595787732573,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8404680899139819,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8338480956245204,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8338480956245204,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8343054929398417,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8343054929398417,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8349595787732573,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8404680899139819,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8430763511738372,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8430763511738372,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8424222653404215,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.835525060823392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.835525060823392,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8357917542046995,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8353343568893783,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8356757576919857,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8356757576919857,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8356757576919857,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8392300934062705,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8392300934062705,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8341789795808671,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.851269666208539,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8457611550678146,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8521891633972682,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8532238416349788,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8422068193535297,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8432414975912402,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8432414975912402,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8483694163276699,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8330054033468177,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8330054033468177,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8328146994128041,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8328146994128041,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.829247749362532,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.822704559984097,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.822704559984097,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.2,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8223631591814896,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8517451674248488,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8592078539920132,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8592078539920132,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8475367458771484,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8475367458771484,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8487500087319648,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8432414975912402,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.832878561143207,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8383870722839315,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8383870722839315,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8383870722839315,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8383870722839315,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.837352394046221,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8325480060314965,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8325480060314965,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8231311440378927,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8227897432352853,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8250106120430325,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 1.5,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8243565262096167,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8576342709698683,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8650969575370325,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8677052187968878,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8677052187968878,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8660164547257616,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8560341106820232,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8511796853747142,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8513582699918202,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8513582699918202,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8513582699918202,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8494040945653806,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8386025182708232,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8386025182708232,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.838215125818715,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8318952022240749,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8324732986101967,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8252760233983459,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8242413451606354,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8631427821105928,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8650969575370325,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8677052187968878,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8677052187968878,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8677052187968878,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8670511329634721,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8621967076561633,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8492255099482747,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8494040945653806,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8496195405522723,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8441110294115478,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8441110294115478,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.84391904345154,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8438443360302402,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8373011466518051,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8307845345390704,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8249019687649601,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 2.5,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8145372552718533,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8621081038728823,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8650969575370325,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8670511329634721,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8670511329634721,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8677052187968878,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8706940724610381,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8687398970345984,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8566881965154387,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8547340210889992,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8532238416349788,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8587323527757033,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8422068193535297,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8410953362047929,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8430495116312325,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8432649576181243,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8416221851964989,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8410374506584876,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.821797677131355,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8175479254758683,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8092273682430259,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8089606748617184,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8621081038728823,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.864062279299322,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8660164547257616,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8670511329634721,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8670511329634721,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8696593942233275,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8647163651327375,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.863129380767691,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8521123584862419,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.84626244654291,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8517709576836346,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8407539354021856,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8427081108286253,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.840949341894286,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.840213910487681,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8349208453338482,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8234104517551873,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8175479254758683,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8164117002742532,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8104339929459529,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 3.5,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8609966207241454,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8634081934659062,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8645635707744174,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8638394800777887,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8636240340908969,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8621272559797785,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8620638892684549,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8623305826497625,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8455383558462813,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8455383558462813,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8449815090567823,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8524441956239466,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.840213910487681,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.840213910487681,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8303909989541522,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8229283123869882,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8188480150688923,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8166271462611451,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.810255408328847,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8059410079360427,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 4.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8032175656272059,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8503002036513884,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8565687794706323,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.858522954897072,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8567473640877381,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8616698586644572,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8623058405968843,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8561613475237327,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8515055463283211,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8559985313382313,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.846935684483222,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8464904064848086,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8464343930081265,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8297302749688471,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8277760995424074,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8271220137089916,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8177051517153879,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8136061973094754,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8059410079360427,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 5.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8503002036513884,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8542085545042677,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8565687794706323,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8565319181008464,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8510234069601219,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.850844822343016,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8510234069601219,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.850844822343016,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8484845973766514,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8374675750952024,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8364328968574918,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8309243857167673,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8234616991496031,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8228076133161875,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8172991021754629,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8166704734776774,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8168859194645691,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 6.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8064972877822997,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.841408808242516,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.05
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8443976619066661,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.1
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8408433261923812,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.15
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8463518373331058,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.2
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8463518373331058,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.25
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8463518373331058,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.3
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8465304219502118,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.35
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8484845973766514,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.4
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8484845973766514,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.45
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8419414079982164,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.5
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8309243857167673,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.55
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8279355320526172,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.6
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8272814462192014,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.65
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8260873354712812,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.7
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8166704734776774,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.75
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8160163876442617,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.8
+          },
+          "metrics": {
+            "ndcg_at_10": 0.810254126302853,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.85
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8082999508764133,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.9
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8085666442577207,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 0.95
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8064972877822997,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "k1": 8.0,
+            "b": 1.0
+          },
+          "metrics": {
+            "ndcg_at_10": 0.7935260900744111,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        }
+      ],
+      "dirichlet": [
+        {
+          "parameters": {
+            "mu": 50
+          },
+          "metrics": {
+            "ndcg_at_10": 0.7755468572371609,
+            "recall_at_10": 0.8955223880597015,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 100
+          },
+          "metrics": {
+            "ndcg_at_10": 0.7761828391695879,
+            "recall_at_10": 0.8955223880597015,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 300
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8064422994111382,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 500
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8163465565178563,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 750
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8179188575140071,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 1000
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8182994499183018,
+            "recall_at_10": 0.9402985074626866,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 1500
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8147615746179865,
+            "recall_at_10": 0.9253731343283582,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 2000
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8100531436211845,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 3000
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8162144585693307,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        },
+        {
+          "parameters": {
+            "mu": 5000
+          },
+          "metrics": {
+            "ndcg_at_10": 0.8378544725282311,
+            "recall_at_10": 0.9104477611940298,
+            "evaluated_claim_count": 67,
+            "skipped_claim_count": 38
+          }
+        }
+      ]
+    },
+    "sentence_selection": {
+      "tfidf": [
+        {
+          "threshold": 0.0,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.01,
+          "metrics": {
+            "precision": 0.14303329223181258,
+            "recall": 0.928,
+            "f1": 0.24786324786324787,
+            "true_positives": 116,
+            "false_positives": 695,
+            "false_negatives": 9,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 811
+          }
+        },
+        {
+          "threshold": 0.02,
+          "metrics": {
+            "precision": 0.15208613728129206,
+            "recall": 0.904,
+            "f1": 0.26036866359447003,
+            "true_positives": 113,
+            "false_positives": 630,
+            "false_negatives": 12,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 743
+          }
+        },
+        {
+          "threshold": 0.03,
+          "metrics": {
+            "precision": 0.15664335664335666,
+            "recall": 0.896,
+            "f1": 0.26666666666666666,
+            "true_positives": 112,
+            "false_positives": 603,
+            "false_negatives": 13,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 715
+          }
+        },
+        {
+          "threshold": 0.04,
+          "metrics": {
+            "precision": 0.15948275862068967,
+            "recall": 0.888,
+            "f1": 0.27040194884287455,
+            "true_positives": 111,
+            "false_positives": 585,
+            "false_negatives": 14,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 696
+          }
+        },
+        {
+          "threshold": 0.05,
+          "metrics": {
+            "precision": 0.16176470588235295,
+            "recall": 0.88,
+            "f1": 0.2732919254658385,
+            "true_positives": 110,
+            "false_positives": 570,
+            "false_negatives": 15,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 680
+          }
+        },
+        {
+          "threshold": 0.06,
+          "metrics": {
+            "precision": 0.17001545595054096,
+            "recall": 0.88,
+            "f1": 0.2849740932642487,
+            "true_positives": 110,
+            "false_positives": 537,
+            "false_negatives": 15,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 647
+          }
+        },
+        {
+          "threshold": 0.07,
+          "metrics": {
+            "precision": 0.17341977309562398,
+            "recall": 0.856,
+            "f1": 0.2884097035040431,
+            "true_positives": 107,
+            "false_positives": 510,
+            "false_negatives": 18,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 617
+          }
+        },
+        {
+          "threshold": 0.08,
+          "metrics": {
+            "precision": 0.1788756388415673,
+            "recall": 0.84,
+            "f1": 0.2949438202247191,
+            "true_positives": 105,
+            "false_positives": 482,
+            "false_negatives": 20,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 587
+          }
+        },
+        {
+          "threshold": 0.09,
+          "metrics": {
+            "precision": 0.18650088809946713,
+            "recall": 0.84,
+            "f1": 0.30523255813953487,
+            "true_positives": 105,
+            "false_positives": 458,
+            "false_negatives": 20,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 563
+          }
+        },
+        {
+          "threshold": 0.1,
+          "metrics": {
+            "precision": 0.1853932584269663,
+            "recall": 0.792,
+            "f1": 0.30045523520485584,
+            "true_positives": 99,
+            "false_positives": 435,
+            "false_negatives": 26,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 534
+          }
+        },
+        {
+          "threshold": 0.11,
+          "metrics": {
+            "precision": 0.1889763779527559,
+            "recall": 0.768,
+            "f1": 0.3033175355450237,
+            "true_positives": 96,
+            "false_positives": 412,
+            "false_negatives": 29,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 508
+          }
+        },
+        {
+          "threshold": 0.12,
+          "metrics": {
+            "precision": 0.19547325102880658,
+            "recall": 0.76,
+            "f1": 0.3109656301145663,
+            "true_positives": 95,
+            "false_positives": 391,
+            "false_negatives": 30,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 486
+          }
+        },
+        {
+          "threshold": 0.13,
+          "metrics": {
+            "precision": 0.2,
+            "recall": 0.728,
+            "f1": 0.3137931034482759,
+            "true_positives": 91,
+            "false_positives": 364,
+            "false_negatives": 34,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 455
+          }
+        },
+        {
+          "threshold": 0.14,
+          "metrics": {
+            "precision": 0.20794392523364486,
+            "recall": 0.712,
+            "f1": 0.321880650994575,
+            "true_positives": 89,
+            "false_positives": 339,
+            "false_negatives": 36,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 428
+          }
+        },
+        {
+          "threshold": 0.15,
+          "metrics": {
+            "precision": 0.21588089330024815,
+            "recall": 0.696,
+            "f1": 0.32954545454545453,
+            "true_positives": 87,
+            "false_positives": 316,
+            "false_negatives": 38,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 403
+          }
+        },
+        {
+          "threshold": 0.16,
+          "metrics": {
+            "precision": 0.2178477690288714,
+            "recall": 0.664,
+            "f1": 0.32806324110671936,
+            "true_positives": 83,
+            "false_positives": 298,
+            "false_negatives": 42,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 381
+          }
+        },
+        {
+          "threshold": 0.17,
+          "metrics": {
+            "precision": 0.2342857142857143,
+            "recall": 0.656,
+            "f1": 0.3452631578947368,
+            "true_positives": 82,
+            "false_positives": 268,
+            "false_negatives": 43,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 350
+          }
+        },
+        {
+          "threshold": 0.18,
+          "metrics": {
+            "precision": 0.24620060790273557,
+            "recall": 0.648,
+            "f1": 0.3568281938325991,
+            "true_positives": 81,
+            "false_positives": 248,
+            "false_negatives": 44,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 329
+          }
+        },
+        {
+          "threshold": 0.19,
+          "metrics": {
+            "precision": 0.25,
+            "recall": 0.6,
+            "f1": 0.35294117647058826,
+            "true_positives": 75,
+            "false_positives": 225,
+            "false_negatives": 50,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 300
+          }
+        },
+        {
+          "threshold": 0.2,
+          "metrics": {
+            "precision": 0.2631578947368421,
+            "recall": 0.6,
+            "f1": 0.36585365853658536,
+            "true_positives": 75,
+            "false_positives": 210,
+            "false_negatives": 50,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 285
+          }
+        },
+        {
+          "threshold": 0.21,
+          "metrics": {
+            "precision": 0.26618705035971224,
+            "recall": 0.592,
+            "f1": 0.36724565756823824,
+            "true_positives": 74,
+            "false_positives": 204,
+            "false_negatives": 51,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 278
+          }
+        },
+        {
+          "threshold": 0.22,
+          "metrics": {
+            "precision": 0.2698412698412698,
+            "recall": 0.544,
+            "f1": 0.36074270557029176,
+            "true_positives": 68,
+            "false_positives": 184,
+            "false_negatives": 57,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 252
+          }
+        },
+        {
+          "threshold": 0.23,
+          "metrics": {
+            "precision": 0.2863247863247863,
+            "recall": 0.536,
+            "f1": 0.3732590529247911,
+            "true_positives": 67,
+            "false_positives": 167,
+            "false_negatives": 58,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 234
+          }
+        },
+        {
+          "threshold": 0.24,
+          "metrics": {
+            "precision": 0.2857142857142857,
+            "recall": 0.48,
+            "f1": 0.3582089552238806,
+            "true_positives": 60,
+            "false_positives": 150,
+            "false_negatives": 65,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 210
+          }
+        },
+        {
+          "threshold": 0.25,
+          "metrics": {
+            "precision": 0.27918781725888325,
+            "recall": 0.44,
+            "f1": 0.3416149068322981,
+            "true_positives": 55,
+            "false_positives": 142,
+            "false_negatives": 70,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 197
+          }
+        },
+        {
+          "threshold": 0.26,
+          "metrics": {
+            "precision": 0.2896174863387978,
+            "recall": 0.424,
+            "f1": 0.34415584415584416,
+            "true_positives": 53,
+            "false_positives": 130,
+            "false_negatives": 72,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 183
+          }
+        },
+        {
+          "threshold": 0.27,
+          "metrics": {
+            "precision": 0.2934131736526946,
+            "recall": 0.392,
+            "f1": 0.3356164383561644,
+            "true_positives": 49,
+            "false_positives": 118,
+            "false_negatives": 76,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 167
+          }
+        },
+        {
+          "threshold": 0.28,
+          "metrics": {
+            "precision": 0.31210191082802546,
+            "recall": 0.392,
+            "f1": 0.3475177304964539,
+            "true_positives": 49,
+            "false_positives": 108,
+            "false_negatives": 76,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 157
+          }
+        },
+        {
+          "threshold": 0.29,
+          "metrics": {
+            "precision": 0.3333333333333333,
+            "recall": 0.376,
+            "f1": 0.3533834586466165,
+            "true_positives": 47,
+            "false_positives": 94,
+            "false_negatives": 78,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 141
+          }
+        },
+        {
+          "threshold": 0.3,
+          "metrics": {
+            "precision": 0.3533834586466165,
+            "recall": 0.376,
+            "f1": 0.3643410852713178,
+            "true_positives": 47,
+            "false_positives": 86,
+            "false_negatives": 78,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 133
+          }
+        },
+        {
+          "threshold": 0.31,
+          "metrics": {
+            "precision": 0.37815126050420167,
+            "recall": 0.36,
+            "f1": 0.36885245901639346,
+            "true_positives": 45,
+            "false_positives": 74,
+            "false_negatives": 80,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 119
+          }
+        },
+        {
+          "threshold": 0.32,
+          "metrics": {
+            "precision": 0.37254901960784315,
+            "recall": 0.304,
+            "f1": 0.33480176211453744,
+            "true_positives": 38,
+            "false_positives": 64,
+            "false_negatives": 87,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 102
+          }
+        },
+        {
+          "threshold": 0.33,
+          "metrics": {
+            "precision": 0.3953488372093023,
+            "recall": 0.272,
+            "f1": 0.3222748815165877,
+            "true_positives": 34,
+            "false_positives": 52,
+            "false_negatives": 91,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 86
+          }
+        },
+        {
+          "threshold": 0.34,
+          "metrics": {
+            "precision": 0.40789473684210525,
+            "recall": 0.248,
+            "f1": 0.30845771144278605,
+            "true_positives": 31,
+            "false_positives": 45,
+            "false_negatives": 94,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 76
+          }
+        },
+        {
+          "threshold": 0.35,
+          "metrics": {
+            "precision": 0.43478260869565216,
+            "recall": 0.24,
+            "f1": 0.30927835051546393,
+            "true_positives": 30,
+            "false_positives": 39,
+            "false_negatives": 95,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 69
+          }
+        },
+        {
+          "threshold": 0.36,
+          "metrics": {
+            "precision": 0.42857142857142855,
+            "recall": 0.216,
+            "f1": 0.2872340425531915,
+            "true_positives": 27,
+            "false_positives": 36,
+            "false_negatives": 98,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 63
+          }
+        },
+        {
+          "threshold": 0.37,
+          "metrics": {
+            "precision": 0.43859649122807015,
+            "recall": 0.2,
+            "f1": 0.27472527472527475,
+            "true_positives": 25,
+            "false_positives": 32,
+            "false_negatives": 100,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 57
+          }
+        },
+        {
+          "threshold": 0.38,
+          "metrics": {
+            "precision": 0.45098039215686275,
+            "recall": 0.184,
+            "f1": 0.26136363636363635,
+            "true_positives": 23,
+            "false_positives": 28,
+            "false_negatives": 102,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 51
+          }
+        },
+        {
+          "threshold": 0.39,
+          "metrics": {
+            "precision": 0.46808510638297873,
+            "recall": 0.176,
+            "f1": 0.2558139534883721,
+            "true_positives": 22,
+            "false_positives": 25,
+            "false_negatives": 103,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 47
+          }
+        },
+        {
+          "threshold": 0.4,
+          "metrics": {
+            "precision": 0.45454545454545453,
+            "recall": 0.16,
+            "f1": 0.23668639053254437,
+            "true_positives": 20,
+            "false_positives": 24,
+            "false_negatives": 105,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 44
+          }
+        },
+        {
+          "threshold": 0.41,
+          "metrics": {
+            "precision": 0.42857142857142855,
+            "recall": 0.12,
+            "f1": 0.1875,
+            "true_positives": 15,
+            "false_positives": 20,
+            "false_negatives": 110,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 35
+          }
+        },
+        {
+          "threshold": 0.42,
+          "metrics": {
+            "precision": 0.42424242424242425,
+            "recall": 0.112,
+            "f1": 0.17721518987341772,
+            "true_positives": 14,
+            "false_positives": 19,
+            "false_negatives": 111,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 33
+          }
+        },
+        {
+          "threshold": 0.43,
+          "metrics": {
+            "precision": 0.43333333333333335,
+            "recall": 0.104,
+            "f1": 0.16774193548387098,
+            "true_positives": 13,
+            "false_positives": 17,
+            "false_negatives": 112,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 30
+          }
+        },
+        {
+          "threshold": 0.44,
+          "metrics": {
+            "precision": 0.4444444444444444,
+            "recall": 0.096,
+            "f1": 0.15789473684210525,
+            "true_positives": 12,
+            "false_positives": 15,
+            "false_negatives": 113,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 27
+          }
+        },
+        {
+          "threshold": 0.45,
+          "metrics": {
+            "precision": 0.4166666666666667,
+            "recall": 0.08,
+            "f1": 0.1342281879194631,
+            "true_positives": 10,
+            "false_positives": 14,
+            "false_negatives": 115,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 24
+          }
+        },
+        {
+          "threshold": 0.46,
+          "metrics": {
+            "precision": 0.36363636363636365,
+            "recall": 0.064,
+            "f1": 0.10884353741496598,
+            "true_positives": 8,
+            "false_positives": 14,
+            "false_negatives": 117,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 22
+          }
+        },
+        {
+          "threshold": 0.47,
+          "metrics": {
+            "precision": 0.42105263157894735,
+            "recall": 0.064,
+            "f1": 0.1111111111111111,
+            "true_positives": 8,
+            "false_positives": 11,
+            "false_negatives": 117,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 19
+          }
+        },
+        {
+          "threshold": 0.48,
+          "metrics": {
+            "precision": 0.4375,
+            "recall": 0.056,
+            "f1": 0.09929078014184398,
+            "true_positives": 7,
+            "false_positives": 9,
+            "false_negatives": 118,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 16
+          }
+        },
+        {
+          "threshold": 0.49,
+          "metrics": {
+            "precision": 0.5,
+            "recall": 0.056,
+            "f1": 0.10071942446043165,
+            "true_positives": 7,
+            "false_positives": 7,
+            "false_negatives": 118,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 14
+          }
+        },
+        {
+          "threshold": 0.5,
+          "metrics": {
+            "precision": 0.46153846153846156,
+            "recall": 0.048,
+            "f1": 0.08695652173913043,
+            "true_positives": 6,
+            "false_positives": 7,
+            "false_negatives": 119,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 13
+          }
+        },
+        {
+          "threshold": 0.51,
+          "metrics": {
+            "precision": 0.45454545454545453,
+            "recall": 0.04,
+            "f1": 0.07352941176470588,
+            "true_positives": 5,
+            "false_positives": 6,
+            "false_negatives": 120,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 11
+          }
+        },
+        {
+          "threshold": 0.52,
+          "metrics": {
+            "precision": 0.4,
+            "recall": 0.032,
+            "f1": 0.05925925925925926,
+            "true_positives": 4,
+            "false_positives": 6,
+            "false_negatives": 121,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 10
+          }
+        },
+        {
+          "threshold": 0.53,
+          "metrics": {
+            "precision": 0.4,
+            "recall": 0.032,
+            "f1": 0.05925925925925926,
+            "true_positives": 4,
+            "false_positives": 6,
+            "false_negatives": 121,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 10
+          }
+        },
+        {
+          "threshold": 0.54,
+          "metrics": {
+            "precision": 0.4444444444444444,
+            "recall": 0.032,
+            "f1": 0.05970149253731343,
+            "true_positives": 4,
+            "false_positives": 5,
+            "false_negatives": 121,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 9
+          }
+        },
+        {
+          "threshold": 0.55,
+          "metrics": {
+            "precision": 0.5,
+            "recall": 0.024,
+            "f1": 0.04580152671755725,
+            "true_positives": 3,
+            "false_positives": 3,
+            "false_negatives": 122,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 6
+          }
+        },
+        {
+          "threshold": 0.56,
+          "metrics": {
+            "precision": 0.6,
+            "recall": 0.024,
+            "f1": 0.046153846153846156,
+            "true_positives": 3,
+            "false_positives": 2,
+            "false_negatives": 122,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 5
+          }
+        },
+        {
+          "threshold": 0.57,
+          "metrics": {
+            "precision": 0.3333333333333333,
+            "recall": 0.008,
+            "f1": 0.015625,
+            "true_positives": 1,
+            "false_positives": 2,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 3
+          }
+        },
+        {
+          "threshold": 0.58,
+          "metrics": {
+            "precision": 0.3333333333333333,
+            "recall": 0.008,
+            "f1": 0.015625,
+            "true_positives": 1,
+            "false_positives": 2,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 3
+          }
+        },
+        {
+          "threshold": 0.59,
+          "metrics": {
+            "precision": 0.5,
+            "recall": 0.008,
+            "f1": 0.015748031496062992,
+            "true_positives": 1,
+            "false_positives": 1,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 2
+          }
+        },
+        {
+          "threshold": 0.6,
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.008,
+            "f1": 0.015873015873015872,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1
+          }
+        },
+        {
+          "threshold": 0.61,
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.008,
+            "f1": 0.015873015873015872,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1
+          }
+        },
+        {
+          "threshold": 0.62,
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.008,
+            "f1": 0.015873015873015872,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1
+          }
+        },
+        {
+          "threshold": 0.63,
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.008,
+            "f1": 0.015873015873015872,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1
+          }
+        },
+        {
+          "threshold": 0.64,
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.008,
+            "f1": 0.015873015873015872,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1
+          }
+        },
+        {
+          "threshold": 0.65,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.66,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.67,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.68,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.69,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.7,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.71,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.72,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.73,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.74,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.75,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.76,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.77,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.78,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.79,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.8,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.81,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.82,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.83,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.84,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.85,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.86,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.87,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.88,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.89,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.9,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.91,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.92,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.93,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.94,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.95,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.96,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.97,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.98,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.99,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 1.0,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        }
+      ],
+      "logistic": [
+        {
+          "threshold": 0.0,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.01,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.02,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.03,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.04,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.05,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.06,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.07,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.08,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.09,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.1,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.11,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.12,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.13,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.14,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.15,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.16,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.17,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.18,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.19,
+          "metrics": {
+            "precision": 0.1127141568981064,
+            "recall": 1.0,
+            "f1": 0.2025931928687196,
+            "true_positives": 125,
+            "false_positives": 984,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1109
+          }
+        },
+        {
+          "threshold": 0.2,
+          "metrics": {
+            "precision": 0.11322463768115942,
+            "recall": 1.0,
+            "f1": 0.20341741253051263,
+            "true_positives": 125,
+            "false_positives": 979,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1104
+          }
+        },
+        {
+          "threshold": 0.21,
+          "metrics": {
+            "precision": 0.11322463768115942,
+            "recall": 1.0,
+            "f1": 0.20341741253051263,
+            "true_positives": 125,
+            "false_positives": 979,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1104
+          }
+        },
+        {
+          "threshold": 0.22,
+          "metrics": {
+            "precision": 0.11436413540713632,
+            "recall": 1.0,
+            "f1": 0.20525451559934318,
+            "true_positives": 125,
+            "false_positives": 968,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1093
+          }
+        },
+        {
+          "threshold": 0.23,
+          "metrics": {
+            "precision": 0.11488970588235294,
+            "recall": 1.0,
+            "f1": 0.20610057708161583,
+            "true_positives": 125,
+            "false_positives": 963,
+            "false_negatives": 0,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1088
+          }
+        },
+        {
+          "threshold": 0.24,
+          "metrics": {
+            "precision": 0.136986301369863,
+            "recall": 0.96,
+            "f1": 0.23976023976023977,
+            "true_positives": 120,
+            "false_positives": 756,
+            "false_negatives": 5,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 876
+          }
+        },
+        {
+          "threshold": 0.25,
+          "metrics": {
+            "precision": 0.13986013986013987,
+            "recall": 0.96,
+            "f1": 0.2441505595116989,
+            "true_positives": 120,
+            "false_positives": 738,
+            "false_negatives": 5,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 858
+          }
+        },
+        {
+          "threshold": 0.26,
+          "metrics": {
+            "precision": 0.14336917562724014,
+            "recall": 0.96,
+            "f1": 0.2494802494802495,
+            "true_positives": 120,
+            "false_positives": 717,
+            "false_negatives": 5,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 837
+          }
+        },
+        {
+          "threshold": 0.27,
+          "metrics": {
+            "precision": 0.14563106796116504,
+            "recall": 0.96,
+            "f1": 0.2528977871443625,
+            "true_positives": 120,
+            "false_positives": 704,
+            "false_negatives": 5,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 824
+          }
+        },
+        {
+          "threshold": 0.28,
+          "metrics": {
+            "precision": 0.14949748743718594,
+            "recall": 0.952,
+            "f1": 0.25841476655808904,
+            "true_positives": 119,
+            "false_positives": 677,
+            "false_negatives": 6,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 796
+          }
+        },
+        {
+          "threshold": 0.29,
+          "metrics": {
+            "precision": 0.15526315789473685,
+            "recall": 0.944,
+            "f1": 0.26666666666666666,
+            "true_positives": 118,
+            "false_positives": 642,
+            "false_negatives": 7,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 760
+          }
+        },
+        {
+          "threshold": 0.3,
+          "metrics": {
+            "precision": 0.15967523680649526,
+            "recall": 0.944,
+            "f1": 0.27314814814814814,
+            "true_positives": 118,
+            "false_positives": 621,
+            "false_negatives": 7,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 739
+          }
+        },
+        {
+          "threshold": 0.31,
+          "metrics": {
+            "precision": 0.1640953716690042,
+            "recall": 0.936,
+            "f1": 0.27923627684964203,
+            "true_positives": 117,
+            "false_positives": 596,
+            "false_negatives": 8,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 713
+          }
+        },
+        {
+          "threshold": 0.32,
+          "metrics": {
+            "precision": 0.16522988505747127,
+            "recall": 0.92,
+            "f1": 0.2801461632155907,
+            "true_positives": 115,
+            "false_positives": 581,
+            "false_negatives": 10,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 696
+          }
+        },
+        {
+          "threshold": 0.33,
+          "metrics": {
+            "precision": 0.16913946587537093,
+            "recall": 0.912,
+            "f1": 0.2853566958698373,
+            "true_positives": 114,
+            "false_positives": 560,
+            "false_negatives": 11,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 674
+          }
+        },
+        {
+          "threshold": 0.34,
+          "metrics": {
+            "precision": 0.17331288343558282,
+            "recall": 0.904,
+            "f1": 0.2908622908622909,
+            "true_positives": 113,
+            "false_positives": 539,
+            "false_negatives": 12,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 652
+          }
+        },
+        {
+          "threshold": 0.35,
+          "metrics": {
+            "precision": 0.17795275590551182,
+            "recall": 0.904,
+            "f1": 0.29736842105263156,
+            "true_positives": 113,
+            "false_positives": 522,
+            "false_negatives": 12,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 635
+          }
+        },
+        {
+          "threshold": 0.36,
+          "metrics": {
+            "precision": 0.1825525040387722,
+            "recall": 0.904,
+            "f1": 0.30376344086021506,
+            "true_positives": 113,
+            "false_positives": 506,
+            "false_negatives": 12,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 619
+          }
+        },
+        {
+          "threshold": 0.37,
+          "metrics": {
+            "precision": 0.18823529411764706,
+            "recall": 0.896,
+            "f1": 0.3111111111111111,
+            "true_positives": 112,
+            "false_positives": 483,
+            "false_negatives": 13,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 595
+          }
+        },
+        {
+          "threshold": 0.38,
+          "metrics": {
+            "precision": 0.19343696027633853,
+            "recall": 0.896,
+            "f1": 0.3181818181818182,
+            "true_positives": 112,
+            "false_positives": 467,
+            "false_negatives": 13,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 579
+          }
+        },
+        {
+          "threshold": 0.39,
+          "metrics": {
+            "precision": 0.19964349376114082,
+            "recall": 0.896,
+            "f1": 0.32653061224489793,
+            "true_positives": 112,
+            "false_positives": 449,
+            "false_negatives": 13,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 561
+          }
+        },
+        {
+          "threshold": 0.4,
+          "metrics": {
+            "precision": 0.2029520295202952,
+            "recall": 0.88,
+            "f1": 0.32983508245877063,
+            "true_positives": 110,
+            "false_positives": 432,
+            "false_negatives": 15,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 542
+          }
+        },
+        {
+          "threshold": 0.41,
+          "metrics": {
+            "precision": 0.2092130518234165,
+            "recall": 0.872,
+            "f1": 0.33746130030959753,
+            "true_positives": 109,
+            "false_positives": 412,
+            "false_negatives": 16,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 521
+          }
+        },
+        {
+          "threshold": 0.42,
+          "metrics": {
+            "precision": 0.20883534136546184,
+            "recall": 0.832,
+            "f1": 0.33386837881219905,
+            "true_positives": 104,
+            "false_positives": 394,
+            "false_negatives": 21,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 498
+          }
+        },
+        {
+          "threshold": 0.43,
+          "metrics": {
+            "precision": 0.21338912133891214,
+            "recall": 0.816,
+            "f1": 0.3383084577114428,
+            "true_positives": 102,
+            "false_positives": 376,
+            "false_negatives": 23,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 478
+          }
+        },
+        {
+          "threshold": 0.44,
+          "metrics": {
+            "precision": 0.21521739130434783,
+            "recall": 0.792,
+            "f1": 0.3384615384615385,
+            "true_positives": 99,
+            "false_positives": 361,
+            "false_negatives": 26,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 460
+          }
+        },
+        {
+          "threshold": 0.45,
+          "metrics": {
+            "precision": 0.2222222222222222,
+            "recall": 0.784,
+            "f1": 0.3462897526501767,
+            "true_positives": 98,
+            "false_positives": 343,
+            "false_negatives": 27,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 441
+          }
+        },
+        {
+          "threshold": 0.46,
+          "metrics": {
+            "precision": 0.22377622377622378,
+            "recall": 0.768,
+            "f1": 0.34657039711191334,
+            "true_positives": 96,
+            "false_positives": 333,
+            "false_negatives": 29,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 429
+          }
+        },
+        {
+          "threshold": 0.47,
+          "metrics": {
+            "precision": 0.2278177458033573,
+            "recall": 0.76,
+            "f1": 0.3505535055350554,
+            "true_positives": 95,
+            "false_positives": 322,
+            "false_negatives": 30,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 417
+          }
+        },
+        {
+          "threshold": 0.48,
+          "metrics": {
+            "precision": 0.21914357682619648,
+            "recall": 0.696,
+            "f1": 0.3333333333333333,
+            "true_positives": 87,
+            "false_positives": 310,
+            "false_negatives": 38,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 397
+          }
+        },
+        {
+          "threshold": 0.49,
+          "metrics": {
+            "precision": 0.2230971128608924,
+            "recall": 0.68,
+            "f1": 0.3359683794466403,
+            "true_positives": 85,
+            "false_positives": 296,
+            "false_negatives": 40,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 381
+          }
+        },
+        {
+          "threshold": 0.5,
+          "metrics": {
+            "precision": 0.22404371584699453,
+            "recall": 0.656,
+            "f1": 0.3340122199592668,
+            "true_positives": 82,
+            "false_positives": 284,
+            "false_negatives": 43,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 366
+          }
+        },
+        {
+          "threshold": 0.51,
+          "metrics": {
+            "precision": 0.22752808988764045,
+            "recall": 0.648,
+            "f1": 0.3367983367983368,
+            "true_positives": 81,
+            "false_positives": 275,
+            "false_negatives": 44,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 356
+          }
+        },
+        {
+          "threshold": 0.52,
+          "metrics": {
+            "precision": 0.23410404624277456,
+            "recall": 0.648,
+            "f1": 0.34394904458598724,
+            "true_positives": 81,
+            "false_positives": 265,
+            "false_negatives": 44,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 346
+          }
+        },
+        {
+          "threshold": 0.53,
+          "metrics": {
+            "precision": 0.24620060790273557,
+            "recall": 0.648,
+            "f1": 0.3568281938325991,
+            "true_positives": 81,
+            "false_positives": 248,
+            "false_negatives": 44,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 329
+          }
+        },
+        {
+          "threshold": 0.54,
+          "metrics": {
+            "precision": 0.25,
+            "recall": 0.632,
+            "f1": 0.35827664399092973,
+            "true_positives": 79,
+            "false_positives": 237,
+            "false_negatives": 46,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 316
+          }
+        },
+        {
+          "threshold": 0.55,
+          "metrics": {
+            "precision": 0.25,
+            "recall": 0.6,
+            "f1": 0.35294117647058826,
+            "true_positives": 75,
+            "false_positives": 225,
+            "false_negatives": 50,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 300
+          }
+        },
+        {
+          "threshold": 0.56,
+          "metrics": {
+            "precision": 0.2596491228070175,
+            "recall": 0.592,
+            "f1": 0.36097560975609755,
+            "true_positives": 74,
+            "false_positives": 211,
+            "false_negatives": 51,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 285
+          }
+        },
+        {
+          "threshold": 0.57,
+          "metrics": {
+            "precision": 0.26353790613718414,
+            "recall": 0.584,
+            "f1": 0.36318407960199006,
+            "true_positives": 73,
+            "false_positives": 204,
+            "false_negatives": 52,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 277
+          }
+        },
+        {
+          "threshold": 0.58,
+          "metrics": {
+            "precision": 0.26666666666666666,
+            "recall": 0.576,
+            "f1": 0.36455696202531646,
+            "true_positives": 72,
+            "false_positives": 198,
+            "false_negatives": 53,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 270
+          }
+        },
+        {
+          "threshold": 0.59,
+          "metrics": {
+            "precision": 0.2737642585551331,
+            "recall": 0.576,
+            "f1": 0.3711340206185567,
+            "true_positives": 72,
+            "false_positives": 191,
+            "false_negatives": 53,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 263
+          }
+        },
+        {
+          "threshold": 0.6,
+          "metrics": {
+            "precision": 0.2788844621513944,
+            "recall": 0.56,
+            "f1": 0.3723404255319149,
+            "true_positives": 70,
+            "false_positives": 181,
+            "false_negatives": 55,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 251
+          }
+        },
+        {
+          "threshold": 0.61,
+          "metrics": {
+            "precision": 0.28270042194092826,
+            "recall": 0.536,
+            "f1": 0.3701657458563536,
+            "true_positives": 67,
+            "false_positives": 170,
+            "false_negatives": 58,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 237
+          }
+        },
+        {
+          "threshold": 0.62,
+          "metrics": {
+            "precision": 0.2920353982300885,
+            "recall": 0.528,
+            "f1": 0.37606837606837606,
+            "true_positives": 66,
+            "false_positives": 160,
+            "false_negatives": 59,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 226
+          }
+        },
+        {
+          "threshold": 0.63,
+          "metrics": {
+            "precision": 0.3004694835680751,
+            "recall": 0.512,
+            "f1": 0.378698224852071,
+            "true_positives": 64,
+            "false_positives": 149,
+            "false_negatives": 61,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 213
+          }
+        },
+        {
+          "threshold": 0.64,
+          "metrics": {
+            "precision": 0.30097087378640774,
+            "recall": 0.496,
+            "f1": 0.37462235649546827,
+            "true_positives": 62,
+            "false_positives": 144,
+            "false_negatives": 63,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 206
+          }
+        },
+        {
+          "threshold": 0.65,
+          "metrics": {
+            "precision": 0.30845771144278605,
+            "recall": 0.496,
+            "f1": 0.3803680981595092,
+            "true_positives": 62,
+            "false_positives": 139,
+            "false_negatives": 63,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 201
+          }
+        },
+        {
+          "threshold": 0.66,
+          "metrics": {
+            "precision": 0.31443298969072164,
+            "recall": 0.488,
+            "f1": 0.3824451410658307,
+            "true_positives": 61,
+            "false_positives": 133,
+            "false_negatives": 64,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 194
+          }
+        },
+        {
+          "threshold": 0.67,
+          "metrics": {
+            "precision": 0.32786885245901637,
+            "recall": 0.48,
+            "f1": 0.38961038961038963,
+            "true_positives": 60,
+            "false_positives": 123,
+            "false_negatives": 65,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 183
+          }
+        },
+        {
+          "threshold": 0.68,
+          "metrics": {
+            "precision": 0.3411764705882353,
+            "recall": 0.464,
+            "f1": 0.39322033898305087,
+            "true_positives": 58,
+            "false_positives": 112,
+            "false_negatives": 67,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 170
+          }
+        },
+        {
+          "threshold": 0.69,
+          "metrics": {
+            "precision": 0.34415584415584416,
+            "recall": 0.424,
+            "f1": 0.37992831541218636,
+            "true_positives": 53,
+            "false_positives": 101,
+            "false_negatives": 72,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 154
+          }
+        },
+        {
+          "threshold": 0.7,
+          "metrics": {
+            "precision": 0.35172413793103446,
+            "recall": 0.408,
+            "f1": 0.37777777777777777,
+            "true_positives": 51,
+            "false_positives": 94,
+            "false_negatives": 74,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 145
+          }
+        },
+        {
+          "threshold": 0.71,
+          "metrics": {
+            "precision": 0.36231884057971014,
+            "recall": 0.4,
+            "f1": 0.38022813688212925,
+            "true_positives": 50,
+            "false_positives": 88,
+            "false_negatives": 75,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 138
+          }
+        },
+        {
+          "threshold": 0.72,
+          "metrics": {
+            "precision": 0.3712121212121212,
+            "recall": 0.392,
+            "f1": 0.38132295719844356,
+            "true_positives": 49,
+            "false_positives": 83,
+            "false_negatives": 76,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 132
+          }
+        },
+        {
+          "threshold": 0.73,
+          "metrics": {
+            "precision": 0.3700787401574803,
+            "recall": 0.376,
+            "f1": 0.373015873015873,
+            "true_positives": 47,
+            "false_positives": 80,
+            "false_negatives": 78,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 127
+          }
+        },
+        {
+          "threshold": 0.74,
+          "metrics": {
+            "precision": 0.3821138211382114,
+            "recall": 0.376,
+            "f1": 0.3790322580645161,
+            "true_positives": 47,
+            "false_positives": 76,
+            "false_negatives": 78,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 123
+          }
+        },
+        {
+          "threshold": 0.75,
+          "metrics": {
+            "precision": 0.3813559322033898,
+            "recall": 0.36,
+            "f1": 0.37037037037037035,
+            "true_positives": 45,
+            "false_positives": 73,
+            "false_negatives": 80,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 118
+          }
+        },
+        {
+          "threshold": 0.76,
+          "metrics": {
+            "precision": 0.4326923076923077,
+            "recall": 0.36,
+            "f1": 0.3930131004366812,
+            "true_positives": 45,
+            "false_positives": 59,
+            "false_negatives": 80,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 104
+          }
+        },
+        {
+          "threshold": 0.77,
+          "metrics": {
+            "precision": 0.46153846153846156,
+            "recall": 0.336,
+            "f1": 0.3888888888888889,
+            "true_positives": 42,
+            "false_positives": 49,
+            "false_negatives": 83,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 91
+          }
+        },
+        {
+          "threshold": 0.78,
+          "metrics": {
+            "precision": 0.46511627906976744,
+            "recall": 0.32,
+            "f1": 0.3791469194312796,
+            "true_positives": 40,
+            "false_positives": 46,
+            "false_negatives": 85,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 86
+          }
+        },
+        {
+          "threshold": 0.79,
+          "metrics": {
+            "precision": 0.48148148148148145,
+            "recall": 0.312,
+            "f1": 0.3786407766990291,
+            "true_positives": 39,
+            "false_positives": 42,
+            "false_negatives": 86,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 81
+          }
+        },
+        {
+          "threshold": 0.8,
+          "metrics": {
+            "precision": 0.4810126582278481,
+            "recall": 0.304,
+            "f1": 0.37254901960784315,
+            "true_positives": 38,
+            "false_positives": 41,
+            "false_negatives": 87,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 79
+          }
+        },
+        {
+          "threshold": 0.81,
+          "metrics": {
+            "precision": 0.5352112676056338,
+            "recall": 0.304,
+            "f1": 0.3877551020408163,
+            "true_positives": 38,
+            "false_positives": 33,
+            "false_negatives": 87,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 71
+          }
+        },
+        {
+          "threshold": 0.82,
+          "metrics": {
+            "precision": 0.5396825396825397,
+            "recall": 0.272,
+            "f1": 0.3617021276595745,
+            "true_positives": 34,
+            "false_positives": 29,
+            "false_negatives": 91,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 63
+          }
+        },
+        {
+          "threshold": 0.83,
+          "metrics": {
+            "precision": 0.5245901639344263,
+            "recall": 0.256,
+            "f1": 0.34408602150537637,
+            "true_positives": 32,
+            "false_positives": 29,
+            "false_negatives": 93,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 61
+          }
+        },
+        {
+          "threshold": 0.84,
+          "metrics": {
+            "precision": 0.5517241379310345,
+            "recall": 0.256,
+            "f1": 0.34972677595628415,
+            "true_positives": 32,
+            "false_positives": 26,
+            "false_negatives": 93,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 58
+          }
+        },
+        {
+          "threshold": 0.85,
+          "metrics": {
+            "precision": 0.5272727272727272,
+            "recall": 0.232,
+            "f1": 0.32222222222222224,
+            "true_positives": 29,
+            "false_positives": 26,
+            "false_negatives": 96,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 55
+          }
+        },
+        {
+          "threshold": 0.86,
+          "metrics": {
+            "precision": 0.5686274509803921,
+            "recall": 0.232,
+            "f1": 0.32954545454545453,
+            "true_positives": 29,
+            "false_positives": 22,
+            "false_negatives": 96,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 51
+          }
+        },
+        {
+          "threshold": 0.87,
+          "metrics": {
+            "precision": 0.6216216216216216,
+            "recall": 0.184,
+            "f1": 0.2839506172839506,
+            "true_positives": 23,
+            "false_positives": 14,
+            "false_negatives": 102,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 37
+          }
+        },
+        {
+          "threshold": 0.88,
+          "metrics": {
+            "precision": 0.59375,
+            "recall": 0.152,
+            "f1": 0.24203821656050956,
+            "true_positives": 19,
+            "false_positives": 13,
+            "false_negatives": 106,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 32
+          }
+        },
+        {
+          "threshold": 0.89,
+          "metrics": {
+            "precision": 0.6296296296296297,
+            "recall": 0.136,
+            "f1": 0.2236842105263158,
+            "true_positives": 17,
+            "false_positives": 10,
+            "false_negatives": 108,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 27
+          }
+        },
+        {
+          "threshold": 0.9,
+          "metrics": {
+            "precision": 0.5909090909090909,
+            "recall": 0.104,
+            "f1": 0.17687074829931973,
+            "true_positives": 13,
+            "false_positives": 9,
+            "false_negatives": 112,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 22
+          }
+        },
+        {
+          "threshold": 0.91,
+          "metrics": {
+            "precision": 0.47058823529411764,
+            "recall": 0.064,
+            "f1": 0.11267605633802817,
+            "true_positives": 8,
+            "false_positives": 9,
+            "false_negatives": 117,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 17
+          }
+        },
+        {
+          "threshold": 0.92,
+          "metrics": {
+            "precision": 0.5,
+            "recall": 0.064,
+            "f1": 0.11347517730496454,
+            "true_positives": 8,
+            "false_positives": 8,
+            "false_negatives": 117,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 16
+          }
+        },
+        {
+          "threshold": 0.93,
+          "metrics": {
+            "precision": 0.6153846153846154,
+            "recall": 0.064,
+            "f1": 0.11594202898550725,
+            "true_positives": 8,
+            "false_positives": 5,
+            "false_negatives": 117,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 13
+          }
+        },
+        {
+          "threshold": 0.94,
+          "metrics": {
+            "precision": 0.7777777777777778,
+            "recall": 0.056,
+            "f1": 0.1044776119402985,
+            "true_positives": 7,
+            "false_positives": 2,
+            "false_negatives": 118,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 9
+          }
+        },
+        {
+          "threshold": 0.95,
+          "metrics": {
+            "precision": 0.6666666666666666,
+            "recall": 0.016,
+            "f1": 0.03125,
+            "true_positives": 2,
+            "false_positives": 1,
+            "false_negatives": 123,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 3
+          }
+        },
+        {
+          "threshold": 0.96,
+          "metrics": {
+            "precision": 1.0,
+            "recall": 0.008,
+            "f1": 0.015873015873015872,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 124,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 1
+          }
+        },
+        {
+          "threshold": 0.97,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.98,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 0.99,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        },
+        {
+          "threshold": 1.0,
+          "metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 125,
+            "sentence_count": 1109,
+            "positive_sentence_count": 125,
+            "predicted_positive_count": 0
+          }
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 8.794350667041726
+}

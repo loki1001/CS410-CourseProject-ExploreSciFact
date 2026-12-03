@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore SciFact</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='search.css') }}">
+</head>
+<body>
+<main>
+  <header class="page-header">
+    <div>
+      <p class="eyebrow">Scientific evidence search</p>
+      <h1>Explore SciFact</h1>
+      <p class="introduction">Find research abstracts and inspect the selected sentences in context.</p>
+    </div>
+    <p class="collection">SciFact · {{ "{:,}".format(corpus_count) }} abstracts</p>
+  </header>
+
+  <form method="get" class="search-form">
+    <label for="claim">Scientific claim</label>
+    <textarea id="claim" name="claim" rows="2" required>{{ claim }}</textarea>
+    <div class="search-controls">
+      <div class="field">
+        <label for="retrieval">Document retrieval</label>
+        <select id="retrieval" name="retrieval">
+          <optgroup label="Compare methods">
+            <option value="both" {% if retrieval_method == 'both' %}selected{% endif %}>Compare BM25 and Dirichlet</option>
+            <option value="all" {% if retrieval_method == 'all' %}selected{% endif %}>Compare all four methods</option>
+          </optgroup>
+          <optgroup label="Individual methods">
+            {% for method, label in method_names.items() %}
+              <option value="{{ method }}" {% if retrieval_method == method %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+          </optgroup>
+        </select>
+      </div>
+      <div class="field">
+        <label for="selector">Sentence selection</label>
+        <select id="selector" name="selector">
+          {% for method, label in sentence_method_names.items() %}
+            <option value="{{ method }}" {% if sentence_method == method %}selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="field count-field">
+        <label for="count">Papers per method</label>
+        <input id="count" name="count" type="number" min="1" max="10" value="{{ result_count }}" required>
+      </div>
+      <button type="submit">Search evidence</button>
+    </div>
+    <div class="example-claims">
+      <span>Try an example:</span>
+      {% for example_label in example_claims %}
+        <button class="example-button" type="submit" name="example" value="{{ example_label }}" formnovalidate>{{ example_label }}</button>
+      {% endfor %}
+    </div>
+  </form>
+
+  {% if message %}
+    <p class="message" role="status">{{ message }}</p>
+  {% elif results %}
+    <div class="results-introduction">
+      <p><mark>Highlighted sentences</mark> are model selections. They may support or contradict the claim.</p>
+      <p class="selection-settings">{{ sentence_method_names[sentence_method] }} · threshold {{ project_settings[sentence_method] }} · sentence numbers start at 0</p>
+    </div>
+    {% if summary_methods %}
+      <div class="results-introduction">
+        <form method="post" action="{{ url_for('search') }}" class="search-form" aria-labelledby="summary-form-heading">
+          <h2 id="summary-form-heading">Cited summary</h2>
+          <p class="selection-settings">Uses the full abstracts from up to the first three papers of one retrieval method. Generation may take a minute or more.</p>
+
+          <input type="hidden" name="claim" value="{{ claim }}">
+          <input type="hidden" name="retrieval" value="{{ retrieval_method }}">
+          <input type="hidden" name="selector" value="{{ sentence_method }}">
+          <input type="hidden" name="count" value="{{ result_count }}">
+
+          <div class="search-controls">
+            <div class="field">
+              <label for="summary-provider">Summary provider</label>
+              <select id="summary-provider" name="summary_provider">
+                {% for provider, label in summary_providers.items() %}
+                  <option value="{{ provider }}" {% if summary_provider == provider %}selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            {% if summary_methods|length > 1 %}
+              <div class="field">
+                <label for="summary-method">Summarize results from</label>
+                <select id="summary-method" name="summary_method">
+                  {% for method in summary_methods %}
+                    <option value="{{ method }}" {% if summary_method == method %}selected{% endif %}>{{ method_names[method] }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+            {% else %}
+              <input type="hidden" name="summary_method" value="{{ summary_methods[0] }}">
+            {% endif %}
+
+            <button type="submit" name="action" value="summarize">Generate cited summary</button>
+          </div>
+        </form>
+
+        {% if summary_error %}
+          <p class="message" role="alert">{{ summary_error }}</p>
+        {% elif summary is not none %}
+          <section class="results-introduction" aria-labelledby="generated-summary-heading">
+            <h2 id="generated-summary-heading">Generated summary</h2>
+            <p class="selection-settings">{{ summary_provider|capitalize }} · {{ method_names[summary_method] }} · {{ summary_paper_ids|length }} source {% if summary_paper_ids|length == 1 %}abstract{% else %}abstracts{% endif %}</p>
+            <p class="selection-settings">Generated text can miss qualifications. Inspect the cited sentences and full abstracts.</p>
+
+            {% if summary["statements"] %}
+              <ol>
+                {% for statement in summary["statements"] %}
+                  <li>
+                    {{ statement.text }}
+                    {% for citation in statement.citations %}
+                      <a href="#sentence-{{ summary_method }}-{{ citation.document_id }}-{{ citation.sentence_index }}">[{{ citation.document_id }}:{{ citation.sentence_index }}]</a>
+                    {% endfor %}
+                  </li>
+                {% endfor %}
+              </ol>
+            {% else %}
+              <p>The model found insufficient relevant information in these abstracts.</p>
+            {% endif %}
+          </section>
+        {% endif %}
+      </div>
+    {% endif %}
+    <div class="rankings {% if results|length == 1 %}single-method{% endif %}">
+      {% for method, papers in results.items() %}
+        <section class="method-results" aria-labelledby="heading-{{ method }}">
+          <div class="method-heading">
+            <h2 id="heading-{{ method }}">{{ method_names[method] }}</h2>
+            <p class="method-settings">
+              {% if method == 'bm25' %}
+                k1={{ project_settings[method]['k1'] }} · b={{ project_settings[method]['b'] }}
+              {% elif method == 'dirichlet' %}
+                mu={{ project_settings[method]['mu'] }}
+              {% elif method == 'semantic' %}
+                {{ semantic_model_name }}
+              {% elif method == 'hybrid' %}
+                k1={{ hybrid_settings['bm25']['k1'] }} · b={{ hybrid_settings['bm25']['b'] }} · candidates={{ hybrid_settings['candidate_depth'] }} · RRF constant={{ hybrid_settings['rrf_constant'] }}
+              {% endif %}
+              · {{ papers|length }} {% if papers|length == 1 %}paper{% else %}papers{% endif %}
+            </p>
+          </div>
+          {% if not papers %}
+            <p class="empty-result">No papers matched this method.</p>
+          {% endif %}
+          <ol class="paper-list">
+            {% for paper in papers %}
+              {% set selected_indices = selections[paper.doc_id] %}
+              <li>
+                <article>
+                  <h3>{{ paper.title }}</h3>
+                  <p class="paper-meta">SciFact {{ paper.doc_id }} · {{ selected_indices|length }} of {{ paper.abstract|length }} sentences selected</p>
+                  {% if selected_indices %}
+                    <p class="passage-label">Selected sentences</p>
+                    <div class="selected-sentences">
+                      {% for sentence in paper.abstract %}
+                        {% if loop.index0 in selected_indices %}
+                          <p><span class="sentence-number">Sentence {{ loop.index0 }}</span><mark>{{ sentence }}</mark></p>
+                        {% endif %}
+                      {% endfor %}
+                    </div>
+                  {% else %}
+                    <p class="empty-selection">No sentence met the selection threshold.</p>
+                  {% endif %}
+                  <details {% if summary is not none and method == summary_method and paper.doc_id in summary_paper_ids %}open{% endif %}>
+                    <summary>Full abstract</summary>
+                    <div class="full-abstract">
+                      {% for sentence in paper.abstract %}
+                        <p id="sentence-{{ method }}-{{ paper.doc_id }}-{{ loop.index0 }}">
+                          <span class="sentence-number">Sentence {{ loop.index0 }}{% if loop.index0 in selected_indices %} · selected{% endif %}</span>
+                          {% if loop.index0 in selected_indices %}<mark>{{ sentence }}</mark>{% else %}{{ sentence }}{% endif %}
+                        </p>
+                      {% endfor %}
+                    </div>
+                  </details>
+                </article>
+              </li>
+            {% endfor %}
+          </ol>
+        </section>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="start-message">Enter a claim above to compare research abstracts and inspect the selected sentences.</p>
+  {% endif %}
+  <footer>Explore SciFact · CS410 Course Project</footer>
+</main>
+</body>
+</html>
