@@ -7,6 +7,8 @@ Explore SciFact takes a scientific claim, retrieves relevant research abstracts,
 
 **Live app:** [Explore SciFact](https://cs410-explore-scifact.onrender.com/)
 
+**Video tutorial:** [Illinois Media Space](https://mediaspace.illinois.edu/media/t/1_tic7bx7p) / [YouTube](https://youtu.be/LQTYZNdOZ2E)
+
 The hosted app uses Gemini for cited summaries. Local runs support Gemini and Ollama.
 
 The project includes:
