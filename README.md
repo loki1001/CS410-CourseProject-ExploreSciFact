@@ -452,3 +452,8 @@ The local interface offers Gemini and Ollama. Render sets `RENDER=true`, which l
 Set `GEMINI_API_KEY` as a secret environment variable on Render for cited summaries. Keep its value outside GitHub.
 
 The free plan was tested with serial searches. Startup and semantic/hybrid comparisons can be slow; some comparisons took over two minutes.
+
+## 10. Acknowledgments and AI Usage
+
+- The majority of the implementation was done by me. Generative AI tools were used to clarify concepts, troubleshoot setup issues similar to those encountered in the MPs, generate initial UI boilerplate, generate and improve the README, add code comments, and assist with debugging and code cleanup.
+- This project uses the [SciFact dataset](https://github.com/allenai/scifact) for educational purposes. All original research papers and dataset annotations are attributed to their respective authors and contributors.
